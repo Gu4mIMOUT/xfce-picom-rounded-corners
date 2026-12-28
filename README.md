@@ -18,4 +18,4 @@ pkill -x picom 2>/dev/null || true
 picom --config ~/.config/picom/picom.conf -b
 
 
-![XFCE panel preview 2](panel-preview2.png)
+# ![XFCE panel preview 2](panel-preview2.png)
