@@ -16,3 +16,6 @@ mkdir -p ~/.config/picom
 cp picom.conf ~/.config/picom/picom.conf
 pkill -x picom 2>/dev/null || true
 picom --config ~/.config/picom/picom.conf -b
+```
+
+![XFCE panel preview 2](panel-preview2.png)
