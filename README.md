@@ -1,5 +1,10 @@
 # XFCE Picom Rounded Corners
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Optimized%20For-Linux%20Rice-2496ED?style=for-the-badge&logo=linux&logoColor=white" alt="Linux">
+  <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="License">
+</p>
+
 ![XFCE panel preview 1](panel-preview1.png)
 
 A working `picom` configuration tested on **XFCE** for rounded corners (`corner-radius = 10`) with exclusions for `Conky`, `Plank`, `xfwm4`, and `Xfce4-screenshooter`.
